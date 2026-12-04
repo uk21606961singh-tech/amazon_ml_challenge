@@ -62,6 +62,4 @@ v2 results: _paste the notebook 2 blocking report and notebook 3 end-to-end line
 * A cross-encoder re-ranker for the hardest pairs; LightGBM / CatBoost comparison; Optuna tuning.
 * IDF statistics are recomputed per split; persist the training statistics if train and test sizes differ a lot.
 
-## Contributors
 
-_List teammates and your own contribution here._
